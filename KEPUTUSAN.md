@@ -14,6 +14,7 @@ Posisi per 16 Desember 2026.
 - Satu proyek Supabase dari awal sampai production.
 - Istilah "kelas video" untuk produk, "modul" untuk potongan aplikasi.
 - Brand pindah dari pintarclaude. Nama baru wajib mengandung "vibecoding" dan berkesan premium modern.
+- Repo `vibecoding-blueprint` dan `kelas-vibecoding-plan` dibuat public (16 Desember 2026).
 
 ## Masih usulan (belum disetujui tegas)
 - Harga bootcamp Rp1,5jt untuk batch 1, lalu Rp2–2,5jt.
@@ -33,7 +34,6 @@ Posisi per 16 Desember 2026.
 7. Hook yang memblokir push berisi `.env`: dibuat sekarang atau nanti?
 
 ## Yang belum sinkron
-- **Repo `vibecoding-blueprint` berstatus public** (dicek 16 Desember 2026), padahal rencananya private karena bagian dari produk berbayar.
 - `read_only=true` belum ada di `RULES.md` maupun `module-deploy.md` di repo itu.
 - Rundown bootcamp dibuat sebelum ada Modul 00, jadi urutannya belum cocok dengan `/blueprint`. Rinciannya di `docs/01-bisnis-dan-produk.md`.
 - Belum ada catatan bahwa `/blueprint` pernah diuji jalan penuh di Claude Code.
@@ -41,9 +41,8 @@ Posisi per 16 Desember 2026.
 - Salinan `/blueprint` di Claude Project adalah versi lama. Yang terbaru ada di GitHub.
 
 ## Langkah berikutnya (usulan urutan)
-1. Ubah repo `vibecoding-blueprint` jadi private.
-2. Pilih segmen, nama brand, dan harga private.
-3. Uji `/blueprint` dari nol sampai deploy dengan aplikasi Catat Order & Stok.
-4. Buat 1 halaman penjualan dan 1 demo.
-5. Posting 5–7 Reels, lalu adakan webinar gratis dan buka pre-order.
-6. Putuskan lanjut, perbaiki, atau stop memakai batas di `docs/04-omzet-dan-skala.md`.
+1. Pilih segmen, nama brand, dan harga private.
+2. Uji `/blueprint` dari nol sampai deploy dengan aplikasi Catat Order & Stok.
+3. Buat 1 halaman penjualan dan 1 demo.
+4. Posting 5–7 Reels, lalu adakan webinar gratis dan buka pre-order.
+5. Putuskan lanjut, perbaiki, atau stop memakai batas di `docs/04-omzet-dan-skala.md`.

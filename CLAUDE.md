@@ -20,4 +20,4 @@ Folder ini berisi dokumen perencanaan bisnis kelas vibecoding, bukan kode aplika
 - Jangan menulis janji penghasilan, kuota palsu, atau countdown palsu.
 - Jangan memakai em dash. Pakai en dash atau pecah kalimatnya.
 - Isi skill `/blueprint` diubah di repo `Linggaept/vibecoding-blueprint`, bukan di sini.
-- Repo ini harus private. Sebelum push pertama, pastikan visibilitasnya.
+- Repo ini public (keputusan owner 16 Desember 2026). Jangan menulis rahasia, data klien, atau data peserta di sini.
