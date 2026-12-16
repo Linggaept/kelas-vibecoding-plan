@@ -1,6 +1,6 @@
 # Alur peserta dan skill /blueprint
 
-Sumber utama skill: https://github.com/Linggaept/vibecoding-blueprint (rangkuman ini mengacu ke commit `3323832`).
+Sumber utama skill: https://github.com/Linggaept/vibecoding-blueprint (rangkuman ini mengacu ke commit `f559165`).
 
 ## Stack
 Next.js (App Router), Supabase cloud lewat MCP, Vitest, Claude Code, deploy ke Vercel. Tidak perlu Supabase CLI atau Docker.

@@ -29,7 +29,7 @@ Dengan angka uang: "Saya pernah dibayar Rp[X] juta untuk bikin sistem ini. Saya 
 
 ## Scarcity yang asli
 - 15 kursi per batch.
-- Rp199rb untuk 50 pembeli pertama, lalu Rp299rb.
+- Rp199rb untuk 30–50 pembeli pertama, lalu Rp299rb. Angka pastinya belum dipilih dan harus ditetapkan sebelum dijual.
 - Harga batch 1 Rp1,5jt, batch berikutnya naik.
 - Tanggal tutup pendaftaran dan tanggal mulai yang jelas.
 

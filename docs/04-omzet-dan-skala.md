@@ -19,7 +19,7 @@ Asumsi:
 - Pendaftar webinar 10% dari pengunjung (tebakan).
 - Kehadiran webinar 30%, 35%, dan 40%.
 - Pembeli bootcamp 3%, 5%, dan 5% dari yang hadir, dibatasi 15 kursi.
-- Di skenario high, 50 pembeli video pertama Rp199rb dan sisanya Rp299rb.
+- Di skenario high, 50 pembeli video pertama Rp199rb dan sisanya Rp299rb. Angka 50 diambil dari batas atas usulan 30–50 yang belum dipilih.
 
 Yang terlihat:
 - Skenario low belum layak membuka bootcamp. Pasang minimal 5 peserta, kalau kurang geser ke batch berikutnya.
@@ -39,16 +39,23 @@ Layak sebagai tes murah, belum layak jadi penghasilan utama. Jokicodingku tetap 
 Batas ini patokan usulan, bukan standar industri. Saat pre-order, tulis tanggal materi jadi dan janji uang kembali kalau batch batal.
 
 ## Menuju Rp100–500jt per bulan
-Asumsi: bootcamp Rp2,5jt, kelas video Rp299rb, private Rp3jt, 5% yang hadir membeli bootcamp, iklan Rp2.000 per pengunjung.
+Asumsi:
+- Harga: bootcamp Rp2,5jt, kelas video Rp299rb, private Rp3jt.
+- Iklan Rp2.000 per pengunjung, diarahkan ke halaman daftar webinar seperti rencana di `03-pemasaran.md`.
+- 10% pengunjung mendaftar webinar, 35% pendaftar hadir.
+- Dari yang hadir, 5% membeli bootcamp dan 10% membeli kelas video (tebakan).
+- Bootcamp maksimal 15 kursi per batch, sama dengan produk di `01-bisnis-dan-produk.md`.
 
-| Target | ± Rp100jt | ± Rp250jt | ± Rp500jt |
+Kelas video di sini dihitung dari yang hadir webinar, bukan 1–2% dari semua pengunjung seperti di tiga skenario di atas, karena pengunjungnya datang ke halaman webinar, bukan halaman kelas video.
+
+| Target | ± Rp100jt | ± Rp250jt | ± Rp490jt |
 |---|---|---|---|
-| Bootcamp | 2 batch × 15 | 5 batch × 15 | 8 batch × 20 |
-| Kelas video | 60 orang | 150 orang | 250 orang |
+| Bootcamp | 2 batch × 15 | 5 batch × 15 | 10 batch × 15 |
+| Kelas video | 60 orang | 150 orang | 300 orang |
 | Private | 3 orang | 6 orang | 8 orang |
-| Hadir webinar | 600 | 1.500 | 3.200 |
-| Pengunjung | ± 17 ribu | ± 43 ribu | ± 91 ribu |
-| Iklan | ± Rp34jt | ± Rp86jt | ± Rp183jt |
+| Hadir webinar | 600 | 1.500 | 3.000 |
+| Pengunjung | ± 17 ribu | ± 43 ribu | ± 86 ribu |
+| Iklan | ± Rp34jt | ± Rp86jt | ± Rp171jt |
 
 Yang susah bukan menambah batch, tapi mengisi kursinya. Ide awal membuka banyak batch dengan konteks berbeda sekaligus disarankan ditunda.
 

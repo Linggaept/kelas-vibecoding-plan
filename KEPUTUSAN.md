@@ -32,6 +32,7 @@ Posisi per 16 Desember 2026.
 5. Budget iklan per bulan.
 6. Nama paket 10 video. Usulan: "10 Langkah: Dari Ide ke App Live".
 7. Hook yang memblokir push berisi `.env`: dibuat sekarang atau nanti?
+8. Harga Rp199rb berlaku untuk berapa pembeli pertama: 30 atau 50? Hitungan omzet memakai 50.
 
 ## Yang belum sinkron
 - `read_only=true` belum ada di `RULES.md` maupun `module-deploy.md` di repo itu.

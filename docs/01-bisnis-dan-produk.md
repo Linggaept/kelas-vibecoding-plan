@@ -20,7 +20,7 @@ Pemilik usaha yang sudah stabil cenderung membayar orang untuk membuatkan sistem
 
 | Produk | Harga awal | Setelah itu | Isi |
 |---|---|---|---|
-| Kelas video | Rp199rb, 30–50 pembeli pertama | Rp299rb | 10 video, belajar sendiri |
+| Kelas video | Rp199rb, 30–50 pembeli pertama (angka pasti belum dipilih) | Rp299rb | 10 video, belajar sendiri |
 | Bootcamp | Rp1,5jt (usulan) | Rp2–2,5jt setelah ada testimoni | 4 minggu, 8 sesi live 90 menit, maks 15 orang, termasuk kelas video |
 | Private 4 sesi | Rp2jt atau Rp3jt (belum dipilih) | – | Dibantu langsung 1-on-1 |
 | Private sampai live | Rp4–6jt (usulan) | – | Didampingi sampai aplikasi online |

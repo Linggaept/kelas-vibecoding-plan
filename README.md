@@ -2,7 +2,7 @@
 
 Rangkuman dua chat perencanaan (14–15 Desember 2026) tentang kelas vibecoding: produk, harga, alur belajar, pemasaran, dan hitungan omzet.
 
-**Repo ini berisi strategi bisnis. Simpan sebagai repo private.**
+**Repo ini public (keputusan 16 Desember 2026). Jangan menulis rahasia, data klien, atau data peserta di sini.**
 
 ## Isi
 | Berkas | Isi |
