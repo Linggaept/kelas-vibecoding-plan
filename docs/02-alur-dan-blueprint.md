@@ -55,6 +55,8 @@ Dokumentasi Supabase menganjurkan MCP tidak disambungkan ke data production. Pil
 Contoh: `https://mcp.supabase.com/mcp?project_ref=abc123&read_only=true`
 
 ## Aplikasi contoh: Catat Order & Stok
+**Diganti toko online (diputuskan Bima, 16 Desember 2026).** Isi di bawah versi lama dan menunggu disusun ulang oleh Lingga. Rinciannya di `01-bisnis-dan-produk.md`.
+
 Toko yang masih mencatat order dan stok di buku, dengan 1 pemilik dan 2 karyawan.
 
 | Aksi | Pemilik | Karyawan |
