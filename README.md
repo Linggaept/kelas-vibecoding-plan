@@ -13,6 +13,7 @@ Rangkuman dua chat perencanaan (14–15 Desember 2026) tentang kelas vibecoding:
 | `docs/03-pemasaran.md` | Funnel, alur pitch webinar, hook, scarcity, rencana Meta Ads |
 | `docs/04-omzet-dan-skala.md` | Skenario low/medium/high, batas lanjut atau stop, jalan ke Rp100–500jt |
 | `docs/05-diagram-papan.md` | Diagram dari dua papan dan detail pelengkapnya |
+| `docs/06-web-dan-brand.md` | Rencana web (company profile, dashboard user, dashboard admin) dan kandidat nama brand |
 | `CLAUDE.md` | Instruksi yang otomatis dibaca Claude Code di folder ini |
 
 ## Tautan
