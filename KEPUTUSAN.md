@@ -1,6 +1,6 @@
 # Keputusan dan status
 
-Posisi per 16 Desember 2026.
+Posisi per 18 Desember 2026.
 
 ## Sudah diputuskan
 - Fokus awal ke vibecoding. Animasi dan editing ditunda.
@@ -26,6 +26,7 @@ Posisi per 16 Desember 2026.
 - Bootcamp belum dijual di awal. Yang dijual sekarang kelas video dan private. Di web, bootcamp tampil di bagian tersendiri tanpa tombol beli (16 Desember 2026).
 - Desain web harus berkesan mahal (16 Desember 2026).
 - Web dikerjakan mulai dari desain. Belum ada development sampai desain disetujui. Mockup dibuat dengan aturan anti-AI-slop (16 Desember 2026).
+- Kode web disimpan di satu monorepo private `akademivibecoding` di akun GitHub Bima. Isinya landing, backend, dashboard user, dan dashboard admin. Pakai Svelte kalau bisa, tidak harus Next.js atau NestJS, dengan JavaScript yang ringan (diputuskan Bima, 18 Desember 2026). Stack web ini terpisah dari stack yang diajarkan di kelas. Rincian stack masih usulan Claude, lihat `docs/06-web-dan-brand.md`.
 - Nama brand final: **Akademi Vibecoding** (16 Desember 2026). Logo dari Bima (wordmark "akademivibecoding"). Menggantikan nama kerja Vibecoding Academy. Domain akademivibecoding.com dan .id belum terdaftar saat dicek 16 Desember 2026, tapi belum dibeli.
 - Mentor kelas: Bima dan Lingga berdua. Di web, nama mereka tidak ditulis eksplisit, dan foto memakai slot dulu sampai foto asli ada (16 Desember 2026).
 - Landing page memakai layout v3, bukan v4 (v4 dinilai kurang bersih). Warnanya mengikuti logo (navy dan biru logo), dan lebar konten 10/12 layar (16 Desember 2026). Mockup kerja: `landing-v5.html`.
@@ -50,6 +51,7 @@ Posisi per 16 Desember 2026.
   - Section "Kamu membangun toko online sendiri." diganti total jadi perjalanan belajar dari awal sampai akhir: vertikal (bukan geser horizontal), tahap disambung panah, tiap tahap punya gambar dan penjelasan singkat, dengan kesan eksklusif dan premium. Rinciannya di `docs/06-web-dan-brand.md`.
   - Teks: kartu "Penjual online" di section "Untuk kamu yang belum pernah coding." diganti "Business owner", dan judul perjalanan jadi "Dari nol sampai aplikasimu jalan."
   - Section "Untuk kamu yang belum pernah coding." ditambah persona Entrepreneur dan kalimat "Siapapun kamu yang mau belajar Vibe Coding!", lalu dibuat lebih menarik dan kena secara emosional. Teksnya kemudian dikurangi: tanpa subjudul, satu kalimat pendek per persona. Lalu dipoles supaya tidak sepi tapi tetap mudah dibaca. Isi teks dan tampilannya masih usulan Claude, rinciannya di `docs/06-web-dan-brand.md`.
+- Landing page final (diputuskan Bima, 18 Desember 2026): v8, dengan section "Pilih cara belajarmu." dan "Mau didampingi mentor?" versi putaran keempat. Salinannya ada di folder `design/` repo web. Nama, foto, dan cerita peserta tetap wajib diganti yang asli sebelum tayang.
 - Footer di semua halaman berisi kontak admin, tautan ketentuan (syarat, refund, privasi), serta nama dan alamat usaha. Checkout punya status menunggu pembayaran untuk transfer bank dan QRIS (diputuskan Bima, 16 Desember 2026). Rinciannya dan usulan yang menyertainya di `docs/06-web-dan-brand.md`.
 
 ## Masih usulan (belum disetujui tegas)

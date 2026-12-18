@@ -38,6 +38,20 @@ Tahapan (diputuskan 16 Desember 2026):
 - Video memakai dummy sampai materi asli direkam.
 - Desain dulu. Development baru dimulai setelah mockup disetujui. Mockup dibuat dengan aturan anti-AI-slop selama dikerjakan.
 
+Repo dan stack web (diputuskan Bima, 18 Desember 2026):
+- Satu monorepo private `akademivibecoding` di akun GitHub Bima. Isinya landing, backend, dashboard user, dan dashboard admin.
+- Pakai Svelte kalau bisa. Tidak harus Next.js atau NestJS. JavaScript yang ringan, tidak bloated.
+- Stack web ini terpisah dari stack yang diajarkan di kelas. Peserta tetap memakai Next.js, Supabase, dan Claude Code.
+- Isi awal repo (18 Desember 2026): README, aturan kerja, dan salinan mockup landing, halaman kelas, checkout, serta ketentuan di folder `design/`. Belum ada kode aplikasi.
+
+Usulan Claude untuk rincian stack (belum diputuskan):
+- SvelteKit untuk landing dan dashboard. Landing dirender jadi HTML statis supaya cepat dibuka dan bagus untuk SEO.
+- Hono untuk backend. Ukurannya kecil dan bisa jalan di Node, Bun, atau Cloudflare.
+- pnpm workspaces tanpa alat monorepo tambahan, dan TypeScript.
+- Susunan folder: `apps/landing`, `apps/dashboard` (user dan admin dalam satu aplikasi, dibedakan lewat peran), `apps/api`, dan `packages/ui` untuk warna, font, serta komponen bersama.
+- Database, login, penyimpanan video, dan payment gateway belum dipilih.
+- Mockup login, dashboard user, dan dashboard admin belum ada. Itu perlu didesain dulu sebelum bagian dashboard dikerjakan.
+
 Arah desain (diputuskan 16 Desember 2026):
 - Arahnya seperti BuildWithAngga (buildwithangga.com): web kelas Indonesia, bukan tampilan SaaS.
 - Yang diambil hanya pola layout, lalu dibuat lebih bagus. Jangan meniru tampilan, warna, logo, atau teks BuildWithAngga, supaya tidak berisiko somasi atau pelanggaran hak cipta.
@@ -145,6 +159,7 @@ Revisi setelah v7 (diputuskan Bima, 16 Desember 2026):
   - Di laptop 961–1180 px foto mentor disembunyikan supaya kotak private dan bootcamp cukup lebar. Di HP foto tampil di atas, kartu beli menumpuk di bagian bawah foto.
   - Dua foto baru dari Unsplash (`foto-cara.jpg`, `foto-mentor.jpg`). Foto kelas video dibalik horizontal supaya orangnya menghadap kartu. Wajib diganti sebelum tayang, sama dengan foto lain. Orang di foto mentor bukan mentor sungguhan.
   - Versi putaran ketiga disimpan di `versi-cara/landing-v8.cara-putih.html`.
+- Landing page dinyatakan final oleh Bima (18 Desember 2026): v8 dengan putaran keempat. Salinannya ada di folder `design/` repo web `akademivibecoding`. Konten contoh (nama, foto, dan cerita peserta, foto Unsplash, data toko) tetap wajib diganti sebelum tayang.
 - Tidak dipakai dulu di "Kenapa harus kami":
   - "Berbahasa Indonesia, untuk yang belum pernah coding", karena sudah ada di section "Untuk kamu yang belum pernah coding".
   - "Mentor praktisi yang membangun aplikasi untuk klien", sampai Bima memastikan klaim ini.
